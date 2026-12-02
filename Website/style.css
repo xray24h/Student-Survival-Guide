@@ -70,6 +70,8 @@ header {
 	flex:1;
 	background-color:white;
 	padding:20px;
+	display:flex;
+	flex-direction:column;
 }
 
 .box h3 {
@@ -78,11 +80,12 @@ header {
 
 .box a {
 	display:inline-block;
-	margin-top:10px;
+	margin-top:auto;
 	padding:10px;
 	background-color:#7ccdc0;
 	color:#333;
 	text-decoration:none;
+	align-self:flex-start;
 }
 
 /* Banner image */
